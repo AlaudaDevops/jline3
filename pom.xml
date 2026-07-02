@@ -23,7 +23,7 @@
     <artifactId>jline-parent</artifactId>
     <name>JLine Parent</name>
     <description>JLine</description>
-    <version>3.21.0</version>
+    <version>3.21.0-alauda</version>
     <packaging>pom</packaging>
 
     <licenses>
